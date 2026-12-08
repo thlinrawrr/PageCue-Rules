@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-08T11:10:00Z",
+  "rules": [
+    {
+      "id": "syosetu-ncode",
+      "domain": "ncode.syosetu.com",
+      "urlPattern": "^https?://ncode\\.syosetu\\.com/[^/]+/\\d+/?$",
+      "nextSelector": "a.c-pager__item--next",
+      "nextXPath": "//a[contains(text(),'次へ')]",
+      "prevSelector": "a.c-pager__item--before",
+      "textHint": "次へ",
+      "preferClick": false
+    },
+    {
+      "id": "kakuyomu-episode",
+      "domain": "kakuyomu.jp",
+      "urlPattern": "^https?://kakuyomu\\.jp/works/\\d+/episodes/\\d+",
+      "nextSelector": "a#contentMain-readNextEpisode",
+      "nextXPath": "//a[@id='contentMain-readNextEpisode']",
+      "prevSelector": "a#contentMain-readPreviousEpisode",
+      "textHint": "次のエピソード",
+      "preferClick": false
+    },
+    {
+      "id": "royalroad-chapter",
+      "domain": "www.royalroad.com",
+      "urlPattern": "^https?://www\\.royalroad\\.com/fiction/\\d+/[^/]+/chapter/\\d+/",
+      "nextSelector": "a.btn-primary[href*='/chapter/']:last-of-type",
+      "nextXPath": "//a[contains(normalize-space(.),'Next Chapter')]",
+      "prevSelector": "a.btn-primary[href*='/chapter/']:first-of-type",
+      "textHint": "Next Chapter",
+      "preferClick": false
+    },
+    {
+      "id": "wuxiaworld-chapter",
+      "domain": "www.wuxiaworld.com",
+      "urlPattern": "^https?://www\\.wuxiaworld\\.com/novel/[^/]+/[^/]+",
+      "nextSelector": "a[href*='/novel/'][aria-label*='Next' i], a.next-chapter",
+      "nextXPath": "//a[contains(normalize-space(.),'Next Chapter')]",
+      "prevSelector": "a[href*='/novel/'][aria-label*='Previous' i], a.prev-chapter",
+      "textHint": "Next Chapter",
+      "preferClick": false
+    },
+    {
+      "id": "biquge-common",
+      "domain": "biquge",
+      "urlPattern": "^https?://[^/]*biqu[^/]*/.+\\.html$",
+      "nextSelector": ".bottem2 a:nth-child(4), .bottem1 a:nth-child(4), .page_chapter a:last-child, #next_url, a#pb_next",
+      "nextXPath": "//a[contains(text(),'下一章') or contains(text(),'下一页')]",
+      "prevSelector": ".bottem2 a:nth-child(2), .bottem1 a:nth-child(2), #prev_url, a#pb_prev",
+      "textHint": "下一章",
+      "preferClick": false
+    },
+    {
+      "id": "czbooks-chapter",
+      "domain": "czbooks.net",
+      "urlPattern": "^https?://czbooks\\.net/n/[^/]+/[^/]+",
+      "nextSelector": "a.next-chapter",
+      "nextXPath": "//a[contains(@class,'next-chapter')]",
+      "prevSelector": "a.prev-chapter",
+      "textHint": "下一章",
+      "preferClick": false
+    }
+  ]
+}
